@@ -33,6 +33,7 @@
 
 ## 협업 규칙 (Codex와 Claude가 번갈아 작업)
 - 저장소는 GitHub 비공개 저장소(`https://github.com/Qionwebstudio/rok2`, 브랜치 `main`)로 여러 컴퓨터에서 이어 작업한다.
+- **이 폴더의 git은 GitHub `rok2` 저장소에만 올린다**(원격 `origin` = `https://github.com/Qionwebstudio/rok2.git`). 천명록(`rok`) 저장소에 커밋·푸시하지 않는다. 푸시 전에 `git remote -v`가 다르면 멈추고 사용자에게 알린다.
 - 시작할 때: 먼저 `git pull`로 최신 기록을 받는다. 그다음 이 파일과 `HANDOFF.md`를 읽는다. 이력이 필요하면 `git log --oneline -5`를 본다.
 - 끝날 때: `HANDOFF.md`를 **최신 상태로 덮어쓰고**(15줄 이내, 지난 기록은 지움) 커밋한 뒤 `git push`로 올린다.
   - 형식: 날짜 / 작업한 도구 / 한 일 / 다음 할 일 / 알려진 문제
